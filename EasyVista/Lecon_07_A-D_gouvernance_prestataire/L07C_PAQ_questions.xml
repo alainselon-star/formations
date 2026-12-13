@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text>$course$/top/Leçon 07 C – Le PAQ, plan d&#x27;assurance qualité</text></category></question>
+<question type="multichoice"><name><text>07C-Q01 Le contrat dit ce que le prestataire doit tenir. Et le PAQ ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Le contrat dit ce que le prestataire doit tenir. Et le PAQ ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le PAQ décrit les moyens : effectifs, formation, procédures, reporting. (Diapositive 4)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 4 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Comment il va le tenir]]></text><feedback format="html"><text><![CDATA[Exact. Le PAQ décrit les moyens : effectifs, formation, procédures, reporting.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Combien il sera payé]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Qui le remplacera en fin de contrat]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Quand on lui appliquera des pénalités]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07C-Q02 Lequel de ces éléments relève du contrat, et non du PAQ ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Lequel de ces éléments relève du contrat, et non du PAQ ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Pénalités et bonus sont dans le contrat ; le PAQ décrit l&#x27;organisation. (Diapositive 4)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 4 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Les pénalités et bonus]]></text><feedback format="html"><text><![CDATA[Exact. Pénalités et bonus sont dans le contrat ; le PAQ décrit l&#x27;organisation.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les effectifs prévus]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le parcours de formation]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les procédures de prise d&#x27;appel]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07C-Q03 Lequel de ces éléments relève du PAQ, et non du contrat ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Lequel de ces éléments relève du PAQ, et non du contrat ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Effectifs et organisation : premier bloc du PAQ. (Diapositive 5)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 5 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Les horaires et le nombre de techniciens]]></text><feedback format="html"><text><![CDATA[Exact. Effectifs et organisation : premier bloc du PAQ.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les délais de résolution par priorité]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les plafonds de pénalités]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les cibles des indicateurs]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07C-Q04 Combien de blocs compte un PAQ dans cette leçon ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Combien de blocs compte un PAQ dans cette leçon ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Effectifs et organisation, formation, procédures, reporting, contrôle qualité. (Diapositive 5)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 5 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[5 : effectifs, formation, procédures, reporting, contrôle qualité]]></text><feedback format="html"><text><![CDATA[Exact. Effectifs et organisation, formation, procédures, reporting, contrôle qualité.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[2 : prix et délais]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[3 : COTECH, COPIL, comité stratégique]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[4 : contrat, PAQ, comités, plan d&#x27;amélioration]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07C-Q05 Lequel de ces noms ne désigne PAS un document équivalent au </text></name>
+<questiontext format="html"><text><![CDATA[<p>Lequel de ces noms ne désigne PAS un document équivalent au PAQ ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le BPU contient les prix. (Diapositive 6)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 6 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Bordereau des prix unitaires]]></text><feedback format="html"><text><![CDATA[Exact. Le BPU contient les prix.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Plan qualité]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 6.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Manuel de service]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 6.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Service Delivery Plan]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 6.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07C-Q06 Quand le PAQ est-il habituellement remis ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Quand le PAQ est-il habituellement remis ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>C&#x27;est souvent un livrable contractuel, avec une date de remise. (Diapositive 7)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 7 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Dans les semaines qui suivent le démarrage du contrat]]></text><feedback format="html"><text><![CDATA[Exact. C&#x27;est souvent un livrable contractuel, avec une date de remise.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[À la fin du contrat]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Uniquement en cas de pénalités]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Chaque semaine en COTECH]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07C-Q07 Qui valide le PAQ ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Qui valide le PAQ ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Un PAQ jamais validé n&#x27;engage personne côté client. (Diapositive 7)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 7 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Le client, en général en COPIL]]></text><feedback format="html"><text><![CDATA[Exact. Un PAQ jamais validé n&#x27;engage personne côté client.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le prestataire seul]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le chef d&#x27;équipe N1]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Personne : il n&#x27;a pas besoin de validation]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07C-Q08 Le PAQ est introuvable. Que faites-vous ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Le PAQ est introuvable. Que faites-vous ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Un PAQ absent est un constat : le prestataire n&#x27;a jamais formalisé son organisation. (Diapositive 9)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 9 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[J&#x27;inscris sa rédaction au plan d&#x27;amélioration, avec une date]]></text><feedback format="html"><text><![CDATA[Exact. Un PAQ absent est un constat : le prestataire n&#x27;a jamais formalisé son organisation.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Je considère que le contrat suffit]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 9.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[J&#x27;applique une pénalité]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 9.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Je le rédige à la place du prestataire]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 9.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07C-Q09 Le PAQ n&#x27;a jamais été validé. Que faites-vous ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Le PAQ n&#x27;a jamais été validé. Que faites-vous ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>La validation engage le client et le prestataire. (Diapositive 9)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 9 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Je le fais valider en COPIL]]></text><feedback format="html"><text><![CDATA[Exact. La validation engage le client et le prestataire.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Je le supprime]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 9.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Je le transmets aux achats pour les prix]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 9.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Rien, ce n&#x27;est pas important]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 9.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07C-Q10 En comité : « Votre PAQ prévoit 6 techniciens. Ce mois-ci, c</text></name>
+<questiontext format="html"><text><![CDATA[<p>En comité : « Votre PAQ prévoit 6 techniciens. Ce mois-ci, combien ? » À quoi sert cette question ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le PAQ sert de référence en comité. (Diapositive 10)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 10 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Comparer la promesse du PAQ à la réalité]]></text><feedback format="html"><text><![CDATA[Exact. Le PAQ sert de référence en comité.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Calculer le prix du mois]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Mesurer la satisfaction utilisateurs]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Choisir les projets de l&#x27;année]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07C-Q11 Pourquoi se méfier d&#x27;un PAQ générique ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Pourquoi se méfier d&#x27;un PAQ générique ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Un PAQ doit décrire l&#x27;organisation réellement mise en place pour vous. (Diapositive 11)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 11 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Copié d&#x27;un autre client, il ne décrit pas votre service]]></text><feedback format="html"><text><![CDATA[Exact. Un PAQ doit décrire l&#x27;organisation réellement mise en place pour vous.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Parce qu&#x27;il est trop court]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 11.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Parce qu&#x27;il contient les prix]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 11.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Parce qu&#x27;il remplace le contrat]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 11.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07C-Q12 Les nouveaux arrivants du N1 sont mal formés. Où inscrire le</text></name>
+<questiontext format="html"><text><![CDATA[<p>Les nouveaux arrivants du N1 sont mal formés. Où inscrire le parcours de formation de 2 jours ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>La formation est un bloc du PAQ ; l&#x27;action correspondante figure aussi au plan d&#x27;amélioration. (Diapositive 10)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 10 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Dans le PAQ]]></text><feedback format="html"><text><![CDATA[Exact. La formation est un bloc du PAQ ; l&#x27;action correspondante figure aussi au plan d&#x27;amélioration.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Dans le BPU]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Dans l&#x27;annexe d&#x27;escalade]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Dans le CCAP]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+</question>
+</quiz>

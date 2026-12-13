@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leçon</title>
+<style>
+:root{--bleu:#0F3D6E;--acc:#0067B8;--clair:#E8F1FA;--or:#F2A900;--dk:#1B2733;--ok:#1E7B3A;--ko:#C0392B;--gris:#F3F5F7}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1B2733;font-family:Segoe UI,Calibri,Arial,sans-serif;color:var(--dk)}
+#app{display:flex;flex-direction:column;height:100%;max-width:1280px;margin:0 auto}
+#stage{position:relative;flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:8px}
+#frame{position:relative;width:100%;max-height:100%;aspect-ratio:16/9;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,.4)}
+#frame img{width:100%;height:100%;display:block;object-fit:contain}
+#cc{background:#0d1620;color:#fff;font-size:17px;line-height:1.45;padding:10px 18px;min-height:64px}
+#cc b{color:#9CC7EE;margin-right:6px}
+#bar{display:flex;align-items:center;gap:8px;background:#0F3D6E;padding:8px 12px;color:#fff;flex-wrap:wrap}
+#bar button{background:#fff;color:var(--bleu);border:0;border-radius:6px;padding:8px 14px;font-size:15px;font-weight:600;cursor:pointer}
+#bar button:disabled{opacity:.4;cursor:default}
+#bar .sp{flex:1}
+#prog{font-size:14px;opacity:.9}
+.over{position:absolute;inset:0;background:#fff;padding:4% 6%;overflow:auto;display:flex;flex-direction:column}
+.over h2{color:var(--bleu);margin:0 0 4px;font-size:clamp(18px,2.6vw,30px)}
+.over .tag{color:var(--acc);font-weight:700;font-size:14px;margin-bottom:12px}
+.over p.q{font-size:clamp(15px,1.9vw,21px);margin:6px 0 14px}
+.opt{display:block;width:100%;text-align:left;background:var(--gris);border:2px solid transparent;border-radius:8px;padding:10px 14px;margin:6px 0;font-size:clamp(14px,1.6vw,18px);cursor:pointer;color:var(--dk)}
+.opt:hover{border-color:var(--acc)}
+.opt.sel{border-color:var(--acc);background:var(--clair)}
+.opt.good{border-color:var(--ok);background:#E6F4EA}
+.opt.bad{border-color:var(--ko);background:#FBECEA}
+.fb{margin-top:10px;padding:10px 14px;border-radius:8px;font-size:clamp(14px,1.6vw,18px)}
+.fb.ok{background:#E6F4EA;color:#14532d}.fb.ko{background:#FBECEA;color:#7f1d1d}
+.big{font-size:clamp(40px,7vw,80px);font-weight:800;margin:10px 0}
+.act{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:12px 20px;font-size:17px;font-weight:600;cursor:pointer}
+.btn.or{background:var(--or);color:var(--dk)}
+#atelier{position:absolute;left:6%;top:74.7%;width:36%;height:12.4%;background:var(--or);color:var(--dk);border:0;border-radius:8px;font-size:clamp(13px,1.8vw,20px);font-weight:700;cursor:pointer;display:none}
+#start{position:absolute;inset:0;background:rgba(15,61,110,.92);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+#start h1{font-size:clamp(20px,3vw,34px);margin:0 0 10px}
+#start p{max-width:640px;font-size:16px;opacity:.95}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="stage"><div id="frame">
+    <img id="img" alt="">
+    <button id="atelier" onclick="openAtelier()">__BTN__</button>
+    <div id="ov" class="over" style="display:none"></div>
+    <div id="start"><h1 id="t0"></h1>
+      <p>Le son est lu par votre navigateur. Montez le volume, ou lisez les sous-titres sous chaque diapositive.</p>
+      <button class="btn or" onclick="begin()">Commencer la leçon</button></div>
+  </div></div>
+  <div id="cc"></div>
+  <div id="bar">
+    <button id="prev" onclick="go(cur-1)">◀ Précédent</button>
+    <button id="replay" onclick="play()">↻ Réécouter</button>
+    <button id="mute" onclick="toggleMute()">🔊 Son</button>
+    <span class="sp"></span><span id="prog"></span><span class="sp"></span>
+    <button id="next" onclick="nextStep()">Suivant ▶</button>
+  </div>
+</div>
+<script src="data.js"></script>
+<script>
+// ---------- SCORM 1.2 ----------
+var SAPI=null;
+function findAPI(w){var n=0;while(w&&!w.API&&w.parent&&w.parent!==w&&n<10){w=w.parent;n++;}return w&&w.API?w.API:null;}
+SAPI=findAPI(window)||(window.opener?findAPI(window.opener):null);
+function sset(k,v){if(SAPI)SAPI.LMSSetValue(k,String(v));}
+function scommit(){if(SAPI)SAPI.LMSCommit("");}
+if(SAPI){SAPI.LMSInitialize("");
+  var st=SAPI.LMSGetValue("cmi.core.lesson_status");
+  if(st!=="completed"&&st!=="passed"){sset("cmi.core.lesson_status","incomplete");}
+  scommit();}
+window.addEventListener("beforeunload",function(){if(SAPI){scommit();SAPI.LMSFinish("");SAPI=null;}});
+
+// ---------- Voix ----------
+var L=window.LESSON, voices=[], V={}, muted=false;
+function pickVoices(){
+  voices=speechSynthesis.getVoices().filter(function(v){return /^fr/i.test(v.lang);});
+  function find(re,lang){return voices.find(function(v){return re.test(v.name)&&(!lang||v.lang.toLowerCase().indexOf(lang)===0);});}
+  var nat=voices.filter(function(v){return /natural|online/i.test(v.name);});
+  var fem=/denise|eloise|vivienne|julie|hortense|celeste|coralie|brigitte|amelie|aurelie|charline|sylvie|sabine/i;
+  var mal=/henri|remy|rémi|paul|claude|alain|jerome|maurice|yves|antoine|gerard|thierry|jean/i;
+  V.narr=nat.find(function(v){return fem.test(v.name)&&/fr-fr/i.test(v.lang);})||find(fem,'fr-fr')||voices[0];
+  V.sophie=nat.find(function(v){return fem.test(v.name)&&v!==V.narr;})||voices.find(function(v){return fem.test(v.name)&&v!==V.narr;})||V.narr;
+  V.karim=nat.find(function(v){return mal.test(v.name);})||find(mal)||V.narr;
+  V.tiers=nat.find(function(v){return fem.test(v.name)&&v!==V.narr&&v!==V.sophie;})||V.sophie;
+}
+if('speechSynthesis' in window){pickVoices();speechSynthesis.onvoiceschanged=pickVoices;}
+var PITCH={narr:1,sophie:1.1,karim:0.85,tiers:0.95};
+function speakLines(lines){
+  if(!('speechSynthesis' in window))return;
+  speechSynthesis.cancel(); if(muted)return;
+  lines.forEach(function(l,i){
+    var u=new SpeechSynthesisUtterance(l.say||l.text); u.lang='fr-FR'; u.rate=1.0;
+    var v=V[l.who]; if(v)u.voice=v;
+    if(!v||(l.who!=='narr'&&V[l.who]===V.narr))u.pitch=PITCH[l.who];
+    u.onstart=function(){showCC(l);};
+    speechSynthesis.speak(u);});
+}
+var NAMES=L.names||{narr:'',sophie:'Sophie :',karim:'Karim :'};
+function showCC(l){document.getElementById('cc').innerHTML=(NAMES[l.who]?'<b>'+NAMES[l.who]+'</b>':'')+esc(l.text);}
+function esc(s){return s.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+function toggleMute(){muted=!muted;document.getElementById('mute').textContent=muted?'🔇 Muet':'🔊 Son';if(muted)speechSynthesis.cancel();else play();}
+
+// ---------- Navigation ----------
+// étapes : diapos 0..quizAfter-1, 'quiz', 'res', puis la dernière diapo
+var cur=0, mode='slide', qi=0, score=0, answered=false, passed=false;
+document.getElementById('t0').textContent=L.title; document.title=L.title;
+function begin(){document.getElementById('start').style.display='none';
+  var loc=SAPI?SAPI.LMSGetValue("cmi.core.lesson_location"):""; var n=parseInt(loc,10);
+  go(isNaN(n)?0:Math.min(n,L.quizAfter-1));}
+function go(i){
+  if(i<0)return; mode='slide';
+  if(i===L.quizAfter && !passed){startQuiz();return;}
+  if(i>=L.slides.length)return;
+  cur=i; var s=L.slides[i];
+  document.getElementById('ov').style.display='none';
+  var im=document.getElementById('img'), last=(i===L.slides.length-1);
+  document.getElementById('atelier').style.display='none';
+  im.onload=function(){document.getElementById('atelier').style.display=(last&&cur===i&&mode==='slide')?'block':'none';};
+  im.src=s.img; im.alt=s.title;
+  document.getElementById('cc').innerHTML=s.lines.map(function(l){return (NAMES[l.who]?'<b>'+NAMES[l.who]+'</b>':'')+esc(l.text);}).join('<br>');
+  document.getElementById('prog').textContent='Diapositive '+(i+1)+' / '+L.slides.length;
+  document.getElementById('prev').disabled=(i===0);
+  document.getElementById('next').disabled=(i===L.slides.length-1);
+  document.getElementById('replay').disabled=false;
+  if(i<L.quizAfter)sset("cmi.core.lesson_location",i),scommit();
+  play();
+}
+function play(){ if(mode==='slide')speakLines(L.slides[cur].lines); }
+function nextStep(){ if(mode==='slide')go(cur+1); }
+
+// ---------- Quiz ----------
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function startQuiz(){speechSynthesis.cancel();mode='quiz';qi=0;score=0;showQ();}
+function showQ(){
+  answered=false; var q=L.questions[qi], ov=document.getElementById('ov');
+  document.getElementById('atelier').style.display='none';
+  document.getElementById('prog').textContent='Question '+(qi+1)+' / '+L.questions.length;
+  document.getElementById('prev').disabled=true; document.getElementById('next').disabled=true; document.getElementById('replay').disabled=true;
+  document.getElementById('cc').innerHTML='Choisissez une réponse, puis cliquez sur Valider.';
+  var opts=shuffle(q.opts.slice());
+  ov.innerHTML='<h2>Vérifiez vos acquis</h2><div class="tag">Question '+(qi+1)+' sur '+L.questions.length+'</div><p class="q">'+esc(q.q)+'</p>'+
+    opts.map(function(o,k){return '<button class="opt" data-k="'+k+'">'+esc(o.t)+'</button>';}).join('')+
+    '<div id="fb"></div><div class="act"><button class="btn" id="val" disabled>Valider</button></div>';
+  ov.style.display='flex'; var sel=-1;
+  ov.querySelectorAll('.opt').forEach(function(b){b.onclick=function(){if(answered)return;ov.querySelectorAll('.opt').forEach(function(x){x.classList.remove('sel');});b.classList.add('sel');sel=+b.dataset.k;document.getElementById('val').disabled=false;};});
+  document.getElementById('val').onclick=function(){
+    if(!answered){answered=true; var o=opts[sel]; if(o.ok)score++;
+      ov.querySelectorAll('.opt').forEach(function(b){var oo=opts[+b.dataset.k]; if(oo.ok)b.classList.add('good'); else if(+b.dataset.k===sel)b.classList.add('bad');});
+      document.getElementById('fb').innerHTML='<div class="fb '+(o.ok?'ok':'ko')+'">'+esc(o.fb)+'</div>';
+      this.textContent=(qi<L.questions.length-1)?'Question suivante ▶':'Voir mon résultat ▶';
+    } else { qi++; if(qi<L.questions.length)showQ(); else results(); }
+  };
+}
+function results(){
+  mode='res'; var pct=Math.round(100*score/L.questions.length), ov=document.getElementById('ov');
+  passed=pct>=L.pass;
+  sset("cmi.core.score.min",0);sset("cmi.core.score.max",100);sset("cmi.core.score.raw",pct);
+  if(passed)sset("cmi.core.lesson_status","completed");
+  scommit();
+  document.getElementById('prog').textContent='Résultat';
+  document.getElementById('cc').innerHTML=passed?'Bravo ! Continuez pour terminer la leçon.':L.review;
+  ov.innerHTML='<h2>'+(passed?'Réussi !':'Pas encore…')+'</h2><div class="tag">Votre score</div><div class="big" style="color:'+(passed?'var(--ok)':'var(--ko)')+'">'+pct+' %</div>'+
+    '<p class="q">'+score+' bonne(s) réponse(s) sur '+L.questions.length+'. Score à atteindre : '+L.pass+' %.</p>'+
+    (passed?'<div class="act"><button class="btn or" onclick="go('+L.quizAfter+')">Continuer ▶</button></div>'
+           :'<p class="q">'+esc(L.review)+'</p><div class="act"><button class="btn" onclick="go('+L.reviewFrom+')">Revoir la leçon</button><button class="btn or" onclick="startQuiz()">Réessayer le quiz</button></div>');
+  ov.style.display='flex';
+}
+function openAtelier(){try{window.top.location.href=L.atelier;}catch(e){window.open(L.atelier,'_blank');}}
+</script>
+</body>
+</html>

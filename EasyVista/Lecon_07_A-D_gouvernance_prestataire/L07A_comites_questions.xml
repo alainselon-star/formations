@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text>$course$/top/Leçon 07 A – COPIL, COTECH et comité stratégique</text></category></question>
+<question type="multichoice"><name><text>07A-Q01 Quelle question résume le rôle du COTECH ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Quelle question résume le rôle du COTECH ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le COTECH est l&#x27;instance du comment. (Diapositive 4)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 4 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[« Comment on réalise ? »]]></text><feedback format="html"><text><![CDATA[Exact. Le COTECH est l&#x27;instance du comment.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[« Est-ce qu&#x27;on y va, et avec quels moyens ? »]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[« Quels projets lancer cette année ? »]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[« Quel budget global pour le support ? »]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07A-Q02 Quelle question résume le rôle du COPIL ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Quelle question résume le rôle du COPIL ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le COPIL pilote un projet ou un contrat et décide. (Diapositive 4)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 4 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[« Ça avance comme prévu ? Que décide-t-on ? »]]></text><feedback format="html"><text><![CDATA[Exact. Le COPIL pilote un projet ou un contrat et décide.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[« Comment on réalise ? »]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[« Quels projets lancer dans l&#x27;entreprise ? »]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[« Qui traite ce ticket ? »]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07A-Q03 Lequel de ces verbes n&#x27;appartient PAS au COPIL ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Lequel de ces verbes n&#x27;appartient PAS au COPIL ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Résoudre est un verbe du COTECH (analyser, résoudre, coordonner, améliorer). (Diapositive 6)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 6 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Résoudre]]></text><feedback format="html"><text><![CDATA[Exact. Résoudre est un verbe du COTECH (analyser, résoudre, coordonner, améliorer).]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Arbitrer]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 6.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Orienter]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 6.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Évaluer]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 6.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07A-Q04 Lequel de ces verbes n&#x27;appartient PAS au COTECH ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Lequel de ces verbes n&#x27;appartient PAS au COTECH ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Arbitrer appartient au COPIL (évaluer, décider, arbitrer, orienter). (Diapositive 5)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 5 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Arbitrer]]></text><feedback format="html"><text><![CDATA[Exact. Arbitrer appartient au COPIL (évaluer, décider, arbitrer, orienter).]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Analyser]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Coordonner]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Améliorer]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07A-Q05 Chez Valdor, à quelle fréquence se réunit le comité stratégi</text></name>
+<questiontext format="html"><text><![CDATA[<p>Chez Valdor, à quelle fréquence se réunit le comité stratégique ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Hebdo pour le COTECH, mensuel pour le COPIL, trimestriel pour le comité stratégique. (Diapositive 4)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 4 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Chaque trimestre]]></text><feedback format="html"><text><![CDATA[Exact. Hebdo pour le COTECH, mensuel pour le COPIL, trimestriel pour le comité stratégique.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Chaque semaine]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Chaque mois]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Une fois par an seulement]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07A-Q06 Le COTECH peut-il modifier l&#x27;échéance d&#x27;une action décidée e</text></name>
+<questiontext format="html"><text><![CDATA[<p>Le COTECH peut-il modifier l&#x27;échéance d&#x27;une action décidée en COPIL ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le COTECH ne tranche pas : il remonte avec des options (décaler, ajouter des moyens, réduire le périmètre). (Diapositive 10)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 10 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Non : il remonte une demande chiffrée au COPIL]]></text><feedback format="html"><text><![CDATA[Exact. Le COTECH ne tranche pas : il remonte avec des options (décaler, ajouter des moyens, réduire le périmètre).]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Oui, s&#x27;il est d&#x27;accord avec le prestataire]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Oui, si le retard est inférieur à un mois]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Non : il doit abandonner l&#x27;action]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07A-Q07 À qui le COPIL rend-il compte ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>À qui le COPIL rend-il compte ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le COPIL pilote dans le cadre fixé par le comité stratégique et lui remonte ce qui dépasse son mandat. (Diapositive 7)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 7 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Au comité stratégique]]></text><feedback format="html"><text><![CDATA[Exact. Le COPIL pilote dans le cadre fixé par le comité stratégique et lui remonte ce qui dépasse son mandat.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Au COTECH]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Au prestataire]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Aux utilisateurs]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07A-Q08 Dans une petite structure, que constate-t-on souvent ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Dans une petite structure, que constate-t-on souvent ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Quand il n&#x27;y a qu&#x27;un projet ou un contrat, les deux niveaux se confondent. (Diapositive 7)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 7 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[COPIL et comité stratégique ne forment qu&#x27;une seule instance]]></text><feedback format="html"><text><![CDATA[Exact. Quand il n&#x27;y a qu&#x27;un projet ou un contrat, les deux niveaux se confondent.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le COTECH remplace le COPIL]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Il n&#x27;y a aucun comité]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le prestataire anime le COPIL]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07A-Q09 Quel point figure dans l&#x27;ordre du jour type d&#x27;un COTECH ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Quel point figure dans l&#x27;ordre du jour type d&#x27;un COTECH ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le COTECH suit la mise en œuvre des décisions du COPIL, point fixe de son ordre du jour. (Diapositive 11)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 11 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Le suivi des décisions du COPIL]]></text><feedback format="html"><text><![CDATA[Exact. Le COTECH suit la mise en œuvre des décisions du COPIL, point fixe de son ordre du jour.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le choix des projets de l&#x27;année]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 11.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[La signature du contrat]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 11.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[La validation du budget global]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 11.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07A-Q10 Quand le prestataire doit-il envoyer son reporting ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Quand le prestataire doit-il envoyer son reporting ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>En séance, on commente les chiffres au lieu de les découvrir. (Diapositive 12)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 12 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[24 à 48 h avant la réunion]]></text><feedback format="html"><text><![CDATA[Exact. En séance, on commente les chiffres au lieu de les découvrir.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Pendant la réunion]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 12.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le lendemain de la réunion]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 12.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Une fois par an]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 12.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07A-Q11 Comment se termine un COTECH bien mené ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Comment se termine un COTECH bien mené ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Récapitulatif : des actions avec un porteur et une date. (Diapositive 11)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 11 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Par ce qui remonte au COPIL et par qui fait quoi, pour quand]]></text><feedback format="html"><text><![CDATA[Exact. Récapitulatif : des actions avec un porteur et une date.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Par la lecture des tickets un par un]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 11.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Par le calcul des pénalités définitives]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 11.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Par la validation du budget de l&#x27;année]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 11.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07A-Q12 « On modernise le support cette année, avec une enveloppe gl</text></name>
+<questiontext format="html"><text><![CDATA[<p>« On modernise le support cette année, avec une enveloppe globale. » Qui le dit ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le comité stratégique fixe le cap et l&#x27;enveloppe. (Diapositive 8)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 8 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Le comité stratégique]]></text><feedback format="html"><text><![CDATA[Exact. Le comité stratégique fixe le cap et l&#x27;enveloppe.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le COPIL]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 8.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le COTECH]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 8.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le chef d&#x27;équipe du prestataire]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 8.]]></text></feedback></answer>
+</question>
+</quiz>

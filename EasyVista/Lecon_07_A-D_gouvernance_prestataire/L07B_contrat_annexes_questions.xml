@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text>$course$/top/Leçon 07 B – Le contrat et ses annexes</text></category></question>
+<question type="multichoice"><name><text>07B-Q01 Quelle partie du contrat n&#x27;est généralement PAS utile à l&#x27;In</text></name>
+<questiontext format="html"><text><![CDATA[<p>Quelle partie du contrat n&#x27;est généralement PAS utile à l&#x27;Incident Manager pour piloter ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Les prix restent aux achats ; vous n&#x27;en avez pas besoin pour piloter. (Diapositive 4)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 4 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Les prix et conditions financières]]></text><feedback format="html"><text><![CDATA[Exact. Les prix restent aux achats ; vous n&#x27;en avez pas besoin pour piloter.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les niveaux de service]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le périmètre]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[La gouvernance]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07B-Q02 Où trouve-t-on ce qui est couvert, et ce qui ne l&#x27;est pas ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Où trouve-t-on ce qui est couvert, et ce qui ne l&#x27;est pas ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le périmètre évite les « ce n&#x27;est pas dans le contrat ». (Diapositive 5)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 5 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Dans l&#x27;annexe Périmètre et catalogue]]></text><feedback format="html"><text><![CDATA[Exact. Le périmètre évite les « ce n&#x27;est pas dans le contrat ».]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Dans l&#x27;annexe Gouvernance]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Dans l&#x27;annexe Escalade]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Dans le BPU]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07B-Q03 Que contient l&#x27;annexe Pénalités et bonus ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Que contient l&#x27;annexe Pénalités et bonus ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Pénalités et bonus : déclencheurs, plafonds, procédure. (Diapositive 5)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 5 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Les déclencheurs, les plafonds et la procédure d&#x27;application]]></text><feedback format="html"><text><![CDATA[Exact. Pénalités et bonus : déclencheurs, plafonds, procédure.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[La liste des comités]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les contacts d&#x27;escalade]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le catalogue des services]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07B-Q04 Que contient l&#x27;annexe Gouvernance ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Que contient l&#x27;annexe Gouvernance ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>La gouvernance décrit comment client et prestataire se rencontrent. (Diapositive 5)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 5 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Les comités, leur fréquence, les participants et les livrables]]></text><feedback format="html"><text><![CDATA[Exact. La gouvernance décrit comment client et prestataire se rencontrent.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les délais de résolution]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les prix unitaires]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les clauses de résiliation]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07B-Q05 « Un P2 résolu en 10 h, c&#x27;est dans les clous ? » Quelle anne</text></name>
+<questiontext format="html"><text><![CDATA[<p>« Un P2 résolu en 10 h, c&#x27;est dans les clous ? » Quelle annexe ouvrir ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Les délais par priorité sont dans l&#x27;annexe SLA. (Diapositive 10)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 10 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Niveaux de service (SLA)]]></text><feedback format="html"><text><![CDATA[Exact. Les délais par priorité sont dans l&#x27;annexe SLA.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Gouvernance]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Escalade et procédures]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Périmètre et catalogue]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07B-Q06 « Le prestataire doit-il gérer les imprimantes ? » Quelle an</text></name>
+<questiontext format="html"><text><![CDATA[<p>« Le prestataire doit-il gérer les imprimantes ? » Quelle annexe ouvrir ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le périmètre dit ce qui est couvert. (Diapositive 10)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 10 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Périmètre et catalogue]]></text><feedback format="html"><text><![CDATA[Exact. Le périmètre dit ce qui est couvert.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Niveaux de service (SLA)]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Pénalités et bonus]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Gouvernance]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07B-Q07 Pourquoi lire le mode de calcul du SLA, et pas seulement la </text></name>
+<questiontext format="html"><text><![CDATA[<p>Pourquoi lire le mode de calcul du SLA, et pas seulement la cible ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Heures ouvrées ou calendaires, temps d&#x27;attente exclu ou non : le résultat change. (Diapositive 6)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 6 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Sans le même calcul, client et prestataire n&#x27;obtiennent pas le même pourcentage]]></text><feedback format="html"><text><![CDATA[Exact. Heures ouvrées ou calendaires, temps d&#x27;attente exclu ou non : le résultat change.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Parce que la cible change chaque mois]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 6.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Parce que le calcul fixe les prix]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 6.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Ce n&#x27;est pas nécessaire]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 6.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07B-Q08 Dans un marché public, que décrit le CCTP ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Dans un marché public, que décrit le CCTP ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>CCTP : cahier des clauses techniques particulières. (Diapositive 7)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 7 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Le besoin technique, le périmètre et les niveaux de service attendus]]></text><feedback format="html"><text><![CDATA[Exact. CCTP : cahier des clauses techniques particulières.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les prix]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les clauses administratives et les pénalités]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le compte rendu des comités]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07B-Q09 Dans un marché public, lequel de ces documents est inutile p</text></name>
+<questiontext format="html"><text><![CDATA[<p>Dans un marché public, lequel de ces documents est inutile pour piloter ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>BPU et DPGF contiennent les prix. (Diapositive 7)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 7 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Le BPU ou la DPGF]]></text><feedback format="html"><text><![CDATA[Exact. BPU et DPGF contiennent les prix.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le CCTP]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le CCAP]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le mémoire technique du titulaire]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07B-Q10 Le service achats refuse de vous transmettre le contrat comp</text></name>
+<questiontext format="html"><text><![CDATA[<p>Le service achats refuse de vous transmettre le contrat complet. Comment l&#x27;interpréter ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Ce n&#x27;est pas un refus de vous aider : les annexes suffisent. (Diapositive 4)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 4 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[C&#x27;est normal : demandez les annexes de service]]></text><feedback format="html"><text><![CDATA[Exact. Ce n&#x27;est pas un refus de vous aider : les annexes suffisent.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[C&#x27;est un blocage à escalader en COPIL]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le prestataire cache quelque chose]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Vous ne pourrez pas piloter]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07B-Q11 Lequel de ces documents faut-il AUSSI demander en arrivant ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Lequel de ces documents faut-il AUSSI demander en arrivant ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Aussi : PAQ, comptes rendus de comités, rapports mensuels, plan d&#x27;amélioration. (Diapositive 9)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 9 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[L&#x27;historique des pénalités appliquées]]></text><feedback format="html"><text><![CDATA[Exact. Aussi : PAQ, comptes rendus de comités, rapports mensuels, plan d&#x27;amélioration.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les fiches de paie des techniciens]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 9.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le BPU]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 9.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les statuts du prestataire]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 9.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07B-Q12 Des comités sont prévus au contrat mais jamais tenus. Quelle</text></name>
+<questiontext format="html"><text><![CDATA[<p>Des comités sont prévus au contrat mais jamais tenus. Quelle annexe a été oubliée ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>L&#x27;annexe de gouvernance prévoit les comités et leurs livrables. (Diapositive 11)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 11 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[La gouvernance]]></text><feedback format="html"><text><![CDATA[Exact. L&#x27;annexe de gouvernance prévoit les comités et leurs livrables.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le périmètre]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 11.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Les pénalités]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 11.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[L&#x27;escalade]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 11.]]></text></feedback></answer>
+</question>
+</quiz>

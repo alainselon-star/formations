@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text>$course$/top/Leçon 07 D – Le plan d&#x27;amélioration continue</text></category></question>
+<question type="multichoice"><name><text>07D-Q01 Comment ITIL appelle-t-il la liste des actions d&#x27;amélioratio</text></name>
+<questiontext format="html"><text><![CDATA[<p>Comment ITIL appelle-t-il la liste des actions d&#x27;amélioration ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le registre d&#x27;amélioration continue liste les actions suivies. (Diapositive 4)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 4 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Le registre d&#x27;amélioration continue (CSI register)]]></text><feedback format="html"><text><![CDATA[Exact. Le registre d&#x27;amélioration continue liste les actions suivies.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le catalogue de services]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le plan d&#x27;assurance qualité]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[La CMDB]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07D-Q02 Par quoi commence une action d&#x27;amélioration ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Par quoi commence une action d&#x27;amélioration ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Constat → cause → action → porteur → date → vérification. (Diapositive 4)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 4 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Un constat chiffré]]></text><feedback format="html"><text><![CDATA[Exact. Constat → cause → action → porteur → date → vérification.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Une pénalité]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Une date d&#x27;échéance]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le choix du porteur]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07D-Q03 Par quoi se termine une action d&#x27;amélioration ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Par quoi se termine une action d&#x27;amélioration ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>On ne ferme qu&#x27;une action dont l&#x27;effet a été vérifié. (Diapositive 4)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 4 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[La vérification de son effet]]></text><feedback format="html"><text><![CDATA[Exact. On ne ferme qu&#x27;une action dont l&#x27;effet a été vérifié.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le paiement d&#x27;une pénalité]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[L&#x27;envoi d&#x27;un e-mail]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[L&#x27;ouverture d&#x27;un ticket]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 4.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07D-Q04 « 22 % de tickets réaffectés en novembre (cible : 10 %) ». D</text></name>
+<questiontext format="html"><text><![CDATA[<p>« 22 % de tickets réaffectés en novembre (cible : 10 %) ». De quel élément s&#x27;agit-il ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le constat est le problème, chiffré. (Diapositive 5)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 5 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Le constat]]></text><feedback format="html"><text><![CDATA[Exact. Le constat est le problème, chiffré.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[La cause]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[L&#x27;action]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[L&#x27;indicateur de succès]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07D-Q05 « Six catégories ambiguës dans le catalogue ». De quel éléme</text></name>
+<questiontext format="html"><text><![CDATA[<p>« Six catégories ambiguës dans le catalogue ». De quel élément s&#x27;agit-il ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>La cause explique pourquoi ça ne va pas. (Diapositive 5)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 5 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[La cause]]></text><feedback format="html"><text><![CDATA[Exact. La cause explique pourquoi ça ne va pas.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le constat]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[La source]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le statut]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07D-Q06 « Moins de 10 % de réaffectations, deux mois de suite ». De </text></name>
+<questiontext format="html"><text><![CDATA[<p>« Moins de 10 % de réaffectations, deux mois de suite ». De quel élément s&#x27;agit-il ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>L&#x27;indicateur de succès dit comment on saura que l&#x27;action a marché. (Diapositive 5)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 5 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[L&#x27;indicateur de succès]]></text><feedback format="html"><text><![CDATA[Exact. L&#x27;indicateur de succès dit comment on saura que l&#x27;action a marché.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le constat]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[La priorité]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[L&#x27;échéance]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 5.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07D-Q07 Laquelle de ces sources peut alimenter un constat ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Laquelle de ces sources peut alimenter un constat ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Sources : KPI, incident majeur, satisfaction, audit, revue qualité, COTECH. (Diapositive 6)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 6 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[L&#x27;enquête de satisfaction]]></text><feedback format="html"><text><![CDATA[Exact. Sources : KPI, incident majeur, satisfaction, audit, revue qualité, COTECH.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le BPU]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 6.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[La liste des prix]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 6.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Le nom du prestataire]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 6.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07D-Q08 Quel statut ne permet PAS encore de fermer une action ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Quel statut ne permet PAS encore de fermer une action ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Réalisée ne veut pas dire efficace : il faut vérifier l&#x27;effet. (Diapositive 7)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 7 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Réalisée]]></text><feedback format="html"><text><![CDATA[Exact. Réalisée ne veut pas dire efficace : il faut vérifier l&#x27;effet.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Vérifiée]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Abandonnée, avec motif]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Aucun : toutes permettent de fermer]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07D-Q09 Une action peut-elle être abandonnée ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Une action peut-elle être abandonnée ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Le statut « abandonnée » existe, mais il se justifie. (Diapositive 7)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 7 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Oui, avec un motif]]></text><feedback format="html"><text><![CDATA[Exact. Le statut « abandonnée » existe, mais il se justifie.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Non, jamais]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Oui, sans justification]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Seulement par le prestataire]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 7.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07D-Q10 Où les actions importantes ou coûteuses sont-elles validées </text></name>
+<questiontext format="html"><text><![CDATA[<p>Où les actions importantes ou coûteuses sont-elles validées ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>La liste est revue en COTECH ; les actions importantes ou coûteuses montent au COPIL. (Diapositive 8)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 8 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[En COPIL]]></text><feedback format="html"><text><![CDATA[Exact. La liste est revue en COTECH ; les actions importantes ou coûteuses montent au COPIL.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[En COTECH]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 8.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Dans le PAQ]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 8.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Par le chef d&#x27;équipe N1 seul]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 8.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07D-Q11 Le prestataire ne tient pas les actions promises. Que prévoi</text></name>
+<questiontext format="html"><text><![CDATA[<p>Le prestataire ne tient pas les actions promises. Que prévoit le contrat ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Les pénalités viennent après un plan d&#x27;action qui n&#x27;a pas marché. (Diapositive 8)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 8 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Des pénalités, en dernier recours]]></text><feedback format="html"><text><![CDATA[Exact. Les pénalités viennent après un plan d&#x27;action qui n&#x27;a pas marché.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[La résiliation immédiate]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 8.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Rien]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 8.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Un bonus]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 8.]]></text></feedback></answer>
+</question>
+<question type="multichoice"><name><text>07D-Q12 Pourquoi éviter d&#x27;avoir trop d&#x27;actions ouvertes ?</text></name>
+<questiontext format="html"><text><![CDATA[<p>Pourquoi éviter d&#x27;avoir trop d&#x27;actions ouvertes ?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Un plan trop long n&#x27;est plus lu. (Diapositive 10)</p>]]></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0.3333333</penalty><hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<correctfeedback format="html"><text>Exact.</text></correctfeedback><partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback><incorrectfeedback format="html"><text><![CDATA[Revoyez la diapositive 10 de la leçon.]]></text></incorrectfeedback>
+<answer fraction="100" format="html"><text><![CDATA[Elles ne sont plus suivies : mieux vaut 5 suivies que 30 oubliées]]></text><feedback format="html"><text><![CDATA[Exact. Un plan trop long n&#x27;est plus lu.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Parce que le COPIL les interdit]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Parce que cela coûte plus cher en pénalités]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+<answer fraction="0" format="html"><text><![CDATA[Ce n&#x27;est pas un problème]]></text><feedback format="html"><text><![CDATA[Non. Revoyez la diapositive 10.]]></text></feedback></answer>
+</question>
+</quiz>
